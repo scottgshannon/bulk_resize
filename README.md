@@ -4,7 +4,7 @@ A simple rust tool for resizing an entire folder of images.
 
 # Why?
 
-I had a collection of wallpaper images that were higher resolution than my desktop.  This meant that each image was >10x the file size of the needed background image.
+I had a collection of wallpaper images that were higher resolution than my desktop.  By resizing to match my desktop I could save >80% of the storage for that folder.
 
 # Why Rust?
 

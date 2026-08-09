@@ -4,7 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-anyhow = "1.0.101"
-argh = "0.1.14"
-image = "0.25.9"
-spmc = "0.3.0"
+anyhow = "^1.0.104"
+argh = "^0.1.19"
+simple_logger = "5.2.0"
+image = "^0.25.10"
+spmc = "^0.3.0"
+log = "0.4.33"
